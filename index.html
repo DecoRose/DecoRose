@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sr-Latn">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Početna | Deco Rose</title>
+    <link rel="icon" href="logo.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+
+<body data-mode="home" data-category="">
+    <div class="announcement">✿ &nbsp; Male stvari, velika inspiracija. &nbsp; ✿</div>
+    <header><a class="brand" href="index.html"><img src="logo.svg" alt=""><span>Deco Rose<small>KREATIVNA
+                    KNJIŽARA</small></span></a>
+        <nav><a href="index.html">Početna</a><a href="proizvodi.html">Katalog</a><a href="o-nama.html">O nama</a><a
+                href="kontakt.html">Kontakt</a></nav>
+        <div class="actions"><a href="proizvodi.html" aria-label="Pretraga">⌕</a><a href="omiljeni.html"
+                aria-label="Omiljeni">♡ <b id="favCount">0</b></a><a href="korpa.html" aria-label="Korpa">🛍 <b
+                    id="cartCount">0</b></a></div>
+    </header>
+    <main>
+        <section class="hero">
+            <div><span class="eyebrow">✿ DOBRO DOŠLI U DECO ROSE</span>
+                <h1>Svaki dan je prilika<br>za nešto <em>kreativno.</em></h1>
+                <p>Od prve školske olovke do posljednjeg detalja na radnom stolu. Pronađi sitnice koje uljepšavaju
+                    svakodnevicu.</p><a class="button" href="proizvodi.html">Istraži kolekciju →</a><a class="secondary"
+                    href="#featured">Naši favoriti</a>
+            </div>
+            <div class="hero-art">
+                <div class="orbit"></div><span class="art a">📒</span><span class="art b">🎀</span><span
+                    class="art c">✏️</span><span class="art d">🌷</span><span class="art e">✂️</span>
+                <div class="art-label">little things<br><em>big dreams.</em></div>
+            </div>
+        </section>
+        <div class="benefits"><span>✿ Pažljivo biran asortiman</span><span>♡ Za svaku kreativnu ideju</span><span>✧
+                Škola i kancelarija</span></div>
+        <section>
+            <div class="section-title"><span class="eyebrow">PRONAĐI SVOJU INSPIRACIJU</span>
+                <h2>Kupuj po kategorijama</h2>
+            </div>
+            <div class="categories"><a href="skolski.html"><span>📐</span><strong>Školski pribor</strong><small>Istraži
+                        →</small></a><a href="kancelarijski.html"><span>📎</span><strong>Kancelarijski
+                        materijal</strong><small>Istraži →</small></a><a
+                    href="sveske.html"><span>📔</span><strong>Sveske i planeri</strong><small>Istraži →</small></a><a
+                    href="pisanje.html"><span>✏️</span><strong>Olovke i pisanje</strong><small>Istraži →</small></a><a
+                    href="kreativni.html"><span>🎨</span><strong>Kreativni kutak</strong><small>Istraži →</small></a><a
+                    href="pokloni.html"><span>🎁</span><strong>Pokloni i sitnice</strong><small>Istraži →</small></a><a
+                    href="torbe.html"><span>🎒</span><strong>Rančevi i pernice</strong><small>Istraži →</small></a><a
+                    href="papir.html"><span>📁</span><strong>Papir i fascikle</strong><small>Istraži →</small></a></div>
+        </section>
+        <section id="featured">
+            <div class="section-title"><span class="eyebrow">MALI DETALJI KOJE VOLIMO</span>
+                <h2>Deco Rose favoriti</h2>
+            </div>
+            <div id="grid" class="product-grid"></div>
+            <div class="center"><a class="button" href="proizvodi.html">Pogledaj sve proizvode →</a></div>
+        </section>
+        <section class="story"><span class="eyebrow">NAŠ MALI SVIJET</span>
+            <h2>Jer kreativnost počinje<br>jednom malom idejom.</h2>
+            <p>Deco Rose je mjesto za sve koji vole boje, papir i detalje koji imaju karakter.</p><a class="secondary"
+                href="o-nama.html">Upoznaj nas →</a>
+        </section>
+    </main>
+    <footer>
+        <div><a class="brand" href="index.html">Deco Rose ✿</a>
+            <p>Prostor za ideje, učenje i male radosti.</p>
+        </div>
+        <div>
+            <h3>Istraži</h3><a href="proizvodi.html">Katalog</a><a href="o-nama.html">O nama</a><a
+                href="kontakt.html">Kontakt</a>
+        </div>
+        <div>
+            <h3>Deco Rose</h3>
+            <p>Kreativna knjižara · Škola · Kancelarija</p><small>© 2026 Deco Rose</small>
+        </div>
+    </footer>
+    <div id="toast" role="status"></div>
+    <dialog id="detail"></dialog>
+    <script src="products.js"></script>
+    <script src="storage.js"></script>
+    <script src="main.js"></script>
+    <script src="catalog.js"></script>
+    <script src="cart.js"></script>
+</body>
+
+</html>
